@@ -1,0 +1,45 @@
+*{
+    font-size:2vw;
+    font-family:Cambria;
+    text-align:center;
+}
+
+body{
+    background-color:lightblue;
+}
+
+.fc{
+    border:solid;
+    padding:0.5%;
+    margin:auto;
+    width:90%;
+    border-radius:20px;
+    background-color:white;
+}
+
+
+
+table{
+    width:90%;
+    margin:auto;
+}
+.btn{
+	margin:3%;
+}
+textarea{
+	resize:none;
+}
+
+@media(max-width:600px){
+	*{
+		font-size:4vw;
+	}
+	.fc{
+		width:95%;
+		border-sizing:border-box;
+		padding:2%;
+	}
+	table{
+		width:100%;
+	}
+}
